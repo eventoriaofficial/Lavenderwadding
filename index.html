@@ -1,0 +1,893 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>دعوة زفاف | سلمى وأحمد</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Cormorant+Garamond:wght@400;500;600;700&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --white:#ffffff;
+      --lavender:#eee7ff;
+      --lavender-2:#d9ccff;
+      --lavender-3:#b9a1ef;
+      --lavender-dark:#7457b8;
+      --black:#3f3552;
+      --muted:#5b5268;
+      --line:rgba(111,85,168,.18);
+      --glass:rgba(255,255,255,.82);
+      --shadow:0 24px 65px rgba(40,25,75,.13);
+      --shadow-soft:0 12px 30px rgba(40,25,75,.10);
+      --radius:28px;
+    }
+
+    *{box-sizing:border-box;margin:0;padding:0}
+
+    html{scroll-behavior:smooth}
+
+    body{
+      min-height:100vh;
+      color:var(--black);
+      font-family:"Tajawal", sans-serif;
+      background:
+        radial-gradient(circle at 15% 8%, rgba(217,204,255,.8), transparent 26%),
+        radial-gradient(circle at 90% 18%, rgba(238,231,255,.95), transparent 24%),
+        radial-gradient(circle at 20% 78%, rgba(217,204,255,.65), transparent 26%),
+        linear-gradient(135deg, #ffffff 0%, #f7f3ff 38%, #ffffff 72%, #eee7ff 100%);
+      overflow-x:hidden;
+    }
+
+    body::before{
+      content:"";
+      position:fixed;
+      inset:0;
+      pointer-events:none;
+      opacity:.55;
+      background-image:
+        radial-gradient(circle at 1px 1px, rgba(111,85,168,.12) 1px, transparent 0);
+      background-size:26px 26px;
+      mask-image:linear-gradient(to bottom, black, transparent 78%);
+      z-index:0;
+    }
+
+    .page{
+      width:min(100%, 980px);
+      margin:0 auto;
+      padding:16px 14px 70px;
+      position:relative;
+      z-index:1;
+    }
+
+    .hero-shell{
+      min-height:100vh;
+      padding:18px 0 32px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+    }
+
+    .phone-card{
+      width:min(100%, 860px);
+      min-height:92vh;
+      position:relative;
+      overflow:hidden;
+      border-radius:42px;
+      background:
+        linear-gradient(180deg, rgba(255,255,255,.94), rgba(255,255,255,.80)),
+        linear-gradient(135deg, var(--white), var(--lavender));
+      box-shadow:var(--shadow);
+      border:1px solid rgba(111,85,168,.16);
+    }
+
+    .phone-card::before,
+    .phone-card::after{
+      content:"";
+      position:absolute;
+      border-radius:50%;
+      pointer-events:none;
+      z-index:0;
+    }
+    .phone-card::before{
+      width:420px;height:420px;
+      right:-165px;top:-145px;
+      background:radial-gradient(circle, rgba(185,161,239,.35), transparent 70%);
+    }
+    .phone-card::after{
+      width:360px;height:360px;
+      left:-130px;bottom:-110px;
+      background:radial-gradient(circle, rgba(217,204,255,.78), transparent 68%);
+    }
+
+    .hero-banner{
+      position:relative;
+      z-index:1;
+      min-height:660px;
+      overflow:hidden;
+      border-radius:42px 42px 0 0;
+      background:
+        linear-gradient(180deg, rgba(255,255,255,.12), rgba(238,231,255,.92) 78%, rgba(255,255,255,.98)),
+        url("b.png") center/cover no-repeat,
+        linear-gradient(135deg, #ffffff, #eee7ff);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:38px 22px 86px;
+    }
+
+    .hero-banner::before{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:
+        linear-gradient(180deg, rgba(255,255,255,.28), rgba(255,255,255,.78) 72%, rgba(238,231,255,.95)),
+        radial-gradient(circle at 50% 46%, rgba(255,255,255,.72), transparent 34%);
+      z-index:0;
+    }
+
+    .hero-content{
+      position:relative;
+      z-index:2;
+      width:min(100%, 640px);
+      margin:auto;
+      text-align:center;
+      padding:18px 12px;
+      border-radius:0;
+      background:transparent;
+      border:0;
+      box-shadow:none;
+      backdrop-filter:none;
+      animation:softEnter 1.1s ease both;
+    }
+
+    @keyframes softEnter{
+      from{opacity:0;transform:translateY(28px) scale(.98)}
+      to{opacity:1;transform:translateY(0) scale(1)}
+    }
+
+    .top-line{
+      direction:ltr;
+      display:inline-flex;
+      gap:10px;
+      align-items:center;
+      justify-content:center;
+      padding:10px 18px;
+      border:1px solid rgba(111,85,168,.18);
+      border-radius:999px;
+      background:rgba(255,255,255,.65);
+      color:var(--muted);
+      font-family:"Cormorant Garamond", serif;
+      letter-spacing:2px;
+      font-size:17px;
+    }
+
+
+
+
+    .arabic-title{
+      font-family:"Aref Ruqaa", serif;
+      font-weight:700;
+      font-size:clamp(45px, 8vw, 82px);
+      line-height:1.28;
+      color:var(--black);
+      margin-top:8px;
+    }
+
+    .english-title{
+      direction:ltr;
+      font-family:"Cormorant Garamond", serif;
+      font-size:clamp(50px, 9vw, 92px);
+      font-weight:600;
+      letter-spacing:5px;
+      color:var(--black);
+      line-height:1.05;
+      margin:26px 0 14px;
+      text-shadow:0 8px 24px rgba(255,255,255,.72);
+    }
+
+    .intro{
+      max-width:520px;
+      margin:12px auto 0;
+      color:var(--muted);
+      font-size:19px;
+      line-height:1.9;
+    }
+
+    .date-pill{
+      width:min(100%, 520px);
+      margin:28px auto 0;
+      display:grid;
+      grid-template-columns:1fr auto 1fr;
+      gap:12px;
+      align-items:center;
+      padding:18px 20px;
+      border-radius:24px;
+      background:linear-gradient(135deg, rgba(255,255,255,.95), rgba(238,231,255,.78));
+      border:1px solid rgba(111,85,168,.18);
+      box-shadow:var(--shadow-soft);
+
+    }
+
+    .date-pill strong{
+      font-size:25px;
+      color:var(--black);
+      line-height:1.3;
+    }
+    .date-pill span{
+      direction:ltr;
+      display:block;
+      font-family:"Cormorant Garamond", serif;
+      color:var(--muted);
+      font-size:18px;
+    }
+    .date-center{
+      width:64px;height:64px;
+      border-radius:22px;
+      display:grid;
+      place-items:center;
+      background:var(--lavender-dark);
+      color:white;
+      font-size:27px;
+      transform:rotate(-7deg);
+    }
+
+    .scroll-cue{
+      position:absolute;
+      left:50%;
+      bottom:26px;
+      transform:translateX(-50%);
+      z-index:4;
+      color:var(--muted);
+      text-align:center;
+      font-size:15px;
+      animation:bounce 2s infinite;
+    }
+    .scroll-cue b{display:block;font-size:26px;color:var(--black)}
+    @keyframes bounce{
+      50%{transform:translateX(-50%) translateY(8px)}
+    }
+
+    .content{
+      position:relative;
+      z-index:2;
+      padding:0 26px 44px;
+      background:linear-gradient(180deg, rgba(255,255,255,.98), rgba(238,231,255,.48), rgba(255,255,255,.98));
+    }
+
+    section{margin:24px auto;max-width:760px}
+
+    .glass{
+      background:var(--glass);
+      border:1px solid rgba(111,85,168,.16);
+      box-shadow:var(--shadow-soft);
+      border-radius:var(--radius);
+      backdrop-filter:blur(10px);
+    }
+
+    .countdown{
+      margin-top:-42px;
+      position:relative;
+      z-index:5;
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      overflow:hidden;
+    }
+
+    .time-box{
+      text-align:center;
+      padding:22px 9px;
+      position:relative;
+    }
+
+    .time-box:not(:last-child)::after{
+      content:"";
+      position:absolute;
+      top:24%;
+      left:0;
+      width:1px;
+      height:52%;
+      background:var(--line);
+    }
+
+    .num{
+      direction:ltr;
+      font-family:"Cormorant Garamond", serif;
+      font-size:42px;
+      font-weight:700;
+      color:var(--black);
+      line-height:1;
+    }
+    .label-ar{margin-top:7px;color:var(--muted);font-weight:600}
+    .label-en{
+      direction:ltr;
+      font-family:"Cormorant Garamond", serif;
+      color:var(--muted);
+      letter-spacing:1.5px;
+      font-size:12px;
+    }
+
+    .section-title{
+      text-align:center;
+      margin:42px auto 18px;
+    }
+    .section-title h2{
+      font-family:"Aref Ruqaa", serif;
+      font-size:34px;
+      color:var(--black);
+    }
+    .section-title p{
+      direction:ltr;
+      font-family:"Cormorant Garamond", serif;
+      color:var(--muted);
+      letter-spacing:2px;
+      font-size:21px;
+      margin-top:3px;
+    }
+
+    .details{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      overflow:hidden;
+    }
+
+    .detail{
+      padding:26px 16px;
+      text-align:center;
+      position:relative;
+      min-height:165px;
+    }
+    .detail:not(:last-child)::after{
+      content:"";
+      position:absolute;
+      left:0;
+      top:22%;
+      width:1px;
+      height:56%;
+      background:var(--line);
+    }
+
+    .icon{
+      width:52px;
+      height:52px;
+      margin:0 auto 12px;
+      border-radius:18px;
+      display:grid;
+      place-items:center;
+      background:linear-gradient(135deg,#fff,var(--lavender));
+      border:1px solid rgba(111,85,168,.18);
+      font-size:24px;
+    }
+
+    .detail h3,
+    .info-card h3{
+      font-size:20px;
+      font-weight:800;
+      margin-bottom:7px;
+      color:var(--black);
+    }
+
+    .en{
+      direction:ltr;
+      font-family:"Cormorant Garamond", serif;
+      color:var(--muted);
+      font-size:18px;
+    }
+
+    .timeline{
+      padding:30px 18px;
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:14px;
+      position:relative;
+      overflow:hidden;
+    }
+
+    .timeline::before{
+      content:"";
+      position:absolute;
+      top:58px;
+      left:12%;
+      right:12%;
+      height:2px;
+      background:linear-gradient(90deg, transparent, var(--lavender-dark), transparent);
+      opacity:.22;
+    }
+
+    .step{
+      text-align:center;
+      position:relative;
+      z-index:1;
+    }
+
+    .step .icon{
+      width:62px;
+      height:62px;
+      border-radius:50%;
+      margin-bottom:10px;
+      background:#fff;
+    }
+
+    .step time{
+      direction:ltr;
+      display:block;
+      font-family:"Cormorant Garamond", serif;
+      font-weight:700;
+      font-size:22px;
+    }
+    .step b{display:block;margin-top:4px}
+    .step span{display:block;color:var(--muted);font-size:14px}
+
+    .rsvp{
+      padding:28px 20px;
+    }
+
+    .rsvp-actions{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:14px;
+    }
+
+    .btn{
+      border:0;
+      cursor:pointer;
+      border-radius:22px;
+      padding:18px 14px;
+      font-family:"Tajawal", sans-serif;
+      font-size:19px;
+      font-weight:800;
+      transition:.25s ease;
+      box-shadow:0 12px 26px rgba(40,25,75,.10);
+    }
+    .btn span{
+      display:block;
+      margin-top:2px;
+      font-weight:500;
+      font-size:17px;
+    }
+    .btn:hover{transform:translateY(-3px)}
+    .yes{
+      background:var(--lavender-dark);
+      color:white;
+    }
+    .yes span{color:rgba(255,255,255,.78)}
+    .no{
+      background:#fff;
+      color:var(--black);
+      border:1px solid rgba(111,85,168,.20);
+    }
+
+    .info-grid{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:16px;
+    }
+    .info-card{
+      padding:26px 20px;
+      text-align:center;
+      min-height:235px;
+    }
+
+    .map-btn,
+    .send-btn{
+      margin-top:18px;
+      width:100%;
+      border:0;
+      border-radius:999px;
+      padding:15px 18px;
+      cursor:pointer;
+      background:var(--lavender-dark);
+      color:#fff;
+      font-family:"Tajawal", sans-serif;
+      font-size:17px;
+      font-weight:800;
+      transition:.25s ease;
+    }
+    .map-btn:hover,.send-btn:hover{transform:translateY(-2px)}
+
+    .dress-colors{
+      margin-top:14px;
+      display:grid;
+      gap:10px;
+      text-align:right;
+    }
+
+    .color-row{
+      display:flex;
+      align-items:center;
+      gap:10px;
+      justify-content:center;
+      color:var(--muted);
+    }
+    .swatch{
+      width:18px;height:18px;border-radius:50%;
+      border:1px solid rgba(0,0,0,.15);
+      flex:0 0 auto;
+    }
+    .baby{background:#bfe8ff}
+    .black{background:#111}
+
+    .gallery{
+      display:grid;
+      grid-template-columns:1.15fr .85fr;
+      gap:16px;
+    }
+    .photo{
+      min-height:395px;
+      border-radius:30px;
+      overflow:hidden;
+      position:relative;
+      box-shadow:var(--shadow-soft);
+      border:1px solid rgba(111,85,168,.14);
+      background:center/cover no-repeat var(--lavender);
+    }
+    .photo::after{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:linear-gradient(180deg, transparent 48%, rgba(0,0,0,.26));
+    }
+    .photo.big{background-image:url("q.png")}
+    .photo.small{
+      min-height:189px;
+      margin-bottom:16px;
+    }
+    .photo.w{background-image:url("w.png")}
+    .photo.e{background-image:url("e.png")}
+
+    .guestbook{
+      padding:28px 20px;
+      text-align:center;
+    }
+
+    textarea{
+      margin-top:16px;
+      width:100%;
+      min-height:125px;
+      resize:vertical;
+      border-radius:22px;
+      border:1px solid rgba(111,85,168,.22);
+      background:#fff;
+      padding:18px;
+      outline:none;
+      font-size:17px;
+      color:var(--black);
+      font-family:"Tajawal", sans-serif;
+      line-height:1.7;
+    }
+
+    .footer{
+      text-align:center;
+      padding:42px 20px 20px;
+    }
+    .footer h2{
+      font-family:"Aref Ruqaa", serif;
+      font-size:34px;
+      color:var(--black);
+    }
+
+    .reveal{
+      opacity:0;
+      transform:translateY(28px);
+      transition:850ms ease;
+    }
+    .reveal.show{
+      opacity:1;
+      transform:translateY(0);
+    }
+
+    .toast{
+      position:fixed;
+      z-index:99;
+      left:50%;
+      bottom:20px;
+      transform:translateX(-50%) translateY(120px);
+      width:min(92%,430px);
+      text-align:center;
+      padding:15px 18px;
+      border-radius:999px;
+      background:#111;
+      color:white;
+      box-shadow:var(--shadow);
+      transition:.35s ease;
+    }
+    .toast.show{transform:translateX(-50%) translateY(0)}
+
+    @media(max-width:760px){
+      .page{padding:0}
+      .phone-card{
+        border-radius:0;
+        min-height:100vh;
+        border:0;
+      }
+      .hero-banner{
+        min-height:650px;
+        border-radius:0;
+        padding-inline:14px;
+      }
+      .hero-content{
+      position:relative;
+      z-index:2;
+      width:min(100%, 640px);
+      margin:auto;
+      text-align:center;
+      padding:18px 12px;
+      border-radius:0;
+      background:transparent;
+      border:0;
+      box-shadow:none;
+      backdrop-filter:none;
+      animation:softEnter 1.1s ease both;
+    }
+
+    @media(max-width:430px){
+      .hero-banner{min-height:620px}
+      .arabic-title{font-size:44px}
+      .english-title{
+      direction:ltr;
+      font-family:"Cormorant Garamond", serif;
+      font-size:clamp(50px, 9vw, 92px);
+      font-weight:600;
+      letter-spacing:5px;
+      color:var(--black);
+      line-height:1.05;
+      margin:26px 0 14px;
+      text-shadow:0 8px 24px rgba(255,255,255,.72);
+    }
+  </style>
+</head>
+
+<body>
+  <main class="page">
+    <div class="phone-card">
+      <section class="hero-banner">
+        <div class="hero-content">
+          <div class="top-line">Wedding Invitation | دعوة زفاف</div>
+
+          <p class="intro">
+            بكل حب وامتنان، نتشرف بدعوتكم لمشاركتنا فرحة العمر
+            <br>
+            <span class="en">With love, we invite you to celebrate our special day</span>
+          </p>
+          <h1 class="english-title">Salma & Ahmed</h1>
+
+          <div class="date-pill">
+            <div>
+              <strong>السبت</strong>
+              <span>Saturday</span>
+            </div>
+            <div class="date-center">7</div>
+            <div>
+              <strong>يوليو 2027</strong>
+              <span>July 2027</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="scroll-cue">
+          <b>⌄</b>
+          اسحب لأسفل
+        </div>
+      </section>
+
+      <div class="content">
+        <section class="countdown glass reveal" aria-label="Countdown">
+          <div class="time-box">
+            <div class="num" id="days">000</div>
+            <div class="label-ar">يوم</div>
+            <div class="label-en">DAYS</div>
+          </div>
+          <div class="time-box">
+            <div class="num" id="hours">00</div>
+            <div class="label-ar">ساعة</div>
+            <div class="label-en">HOURS</div>
+          </div>
+          <div class="time-box">
+            <div class="num" id="minutes">00</div>
+            <div class="label-ar">دقيقة</div>
+            <div class="label-en">MINUTES</div>
+          </div>
+          <div class="time-box">
+            <div class="num" id="seconds">00</div>
+            <div class="label-ar">ثانية</div>
+            <div class="label-en">SECONDS</div>
+          </div>
+        </section>
+
+        <section class="details glass reveal">
+          <div class="detail">
+            <div class="icon">📅</div>
+            <h3>السبت 7 يوليو 2027</h3>
+            <p class="en">Saturday, 7 July 2027</p>
+          </div>
+          <div class="detail">
+            <div class="icon">🕖</div>
+            <h3>الساعة 7:00 مساءً</h3>
+            <p class="en">7:00 PM</p>
+          </div>
+          <div class="detail">
+            <div class="icon">📍</div>
+            <h3>قاعة لافندر</h3>
+            <p class="en">Lavender Hall</p>
+          </div>
+        </section>
+
+        <section class="section-title reveal">
+          <h2>جدول اليوم</h2>
+          <p>Our Day</p>
+        </section>
+
+        <section class="timeline glass reveal">
+          <div class="step">
+            <div class="icon">🥂</div>
+            <time>6:00 PM</time>
+            <b>الاستقبال</b>
+            <span>Guest Reception</span>
+          </div>
+          <div class="step">
+            <div class="icon">💍</div>
+            <time>7:00 PM</time>
+            <b>العقد والزفاف</b>
+            <span>Ceremony</span>
+          </div>
+          <div class="step">
+            <div class="icon">🍽️</div>
+            <time>8:00 PM</time>
+            <b>العشاء</b>
+            <span>Dinner</span>
+          </div>
+          <div class="step">
+            <div class="icon">🎉</div>
+            <time>9:30 PM</time>
+            <b>الاحتفال</b>
+            <span>Celebration</span>
+          </div>
+        </section>
+
+        <section class="section-title reveal">
+          <h2>تأكيد الحضور</h2>
+          <p>RSVP</p>
+        </section>
+
+        <section class="rsvp glass reveal">
+          <div class="rsvp-actions">
+            <button class="btn yes" type="button" id="yesBtn">
+              نعم، سأحضر
+              <span>Yes, I’ll be there</span>
+            </button>
+            <button class="btn no" type="button" id="noBtn">
+              للأسف، لن أتمكن
+              <span>Sorry, I can’t attend</span>
+            </button>
+          </div>
+        </section>
+
+        <section class="info-grid reveal">
+          <article class="info-card glass">
+            <div class="icon">📍</div>
+            <h3>الموقع | Location</h3>
+            <p>قاعة لافندر للحفلات</p>
+            <p class="en">Lavender Hall</p>
+            <button class="map-btn" id="mapBtn" type="button">عرض الخريطة | View Map</button>
+          </article>
+
+          <article class="info-card glass">
+            <div class="icon">👗</div>
+            <h3>الزي الرسمي | Dress Code</h3>
+            <p>ألوان هادئة وأنيقة</p>
+            <div class="dress-colors">
+              <div class="color-row"><span class="swatch baby"></span> Baby blue for girls</div>
+              <div class="color-row"><span class="swatch black"></span> Black for men</div>
+            </div>
+          </article>
+        </section>
+
+        <section class="section-title reveal">
+          <h2>لحظات من الحلم</h2>
+          <p>Dream Moments</p>
+        </section>
+
+        <section class="gallery reveal">
+          <div class="photo big"></div>
+          <div>
+            <div class="photo small w"></div>
+            <div class="photo small e"></div>
+          </div>
+        </section>
+
+        <section class="section-title reveal">
+          <h2>رسالة للعروسين</h2>
+          <p>Message to the Couple</p>
+        </section>
+
+        <section class="guestbook glass reveal">
+          <p>
+            اكتب رسالة لطيفة للعروسين، وسيتم فتحها مباشرة على واتساب.
+            <br>
+            <span class="en">Write a sweet note and send it directly through WhatsApp.</span>
+          </p>
+          <textarea id="guestNote" placeholder="اكتب رسالتك هنا..."></textarea>
+          <button class="send-btn" id="sendNote" type="button">إرسال على واتساب | Send on WhatsApp</button>
+        </section>
+
+        <footer class="footer reveal">
+          <h2>ننتظر حضوركم بكل فرح</h2>
+          <p class="en">We can’t wait to celebrate with you</p>
+        </footer>
+      </div>
+    </div>
+  </main>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    const phoneNumber = "201004105966";
+    const mapLink = "https://www.google.com/maps/place/%D9%82%D8%A7%D8%B9%D8%A9+%D9%84%D8%A7%D9%81%D9%86%D8%AF%D8%B1+%D9%84%D9%84%D8%AD%D9%81%D9%84%D8%A7%D8%AA%E2%80%AD/@30.1581405,31.403445,17z/data=!3m1!4b1!4m6!3m5!1s0x1458117e0b9cc9af:0x73f23cf5f2add441!8m2!3d30.1581405!4d31.403445!16s%2Fg%2F11vldgylgh?entry=ttu&g_ep=EgoyMDI2MDYwMS4wIKXMDSoASAFQAw%3D%3D";
+
+    function openWhatsApp(message){
+      const url = "https://wa.me/" + phoneNumber + "?text=" + encodeURIComponent(message);
+      window.open(url, "_blank");
+    }
+
+    function showToast(message){
+      const toast = document.getElementById("toast");
+      toast.textContent = message;
+      toast.classList.add("show");
+      setTimeout(() => toast.classList.remove("show"), 2800);
+    }
+
+    document.getElementById("yesBtn").addEventListener("click", () => {
+      openWhatsApp("السلام عليكم، أؤكد حضوري حفل زفاف سلمى وأحمد في قاعة لافندر إن شاء الله.");
+    });
+
+    document.getElementById("noBtn").addEventListener("click", () => {
+      openWhatsApp("السلام عليكم، شكرًا على الدعوة الجميلة. للأسف لن أتمكن من حضور حفل زفاف سلمى وأحمد. مع أطيب التمنيات.");
+    });
+
+    document.getElementById("sendNote").addEventListener("click", () => {
+      const note = document.getElementById("guestNote").value.trim();
+      if(!note){
+        showToast("اكتب الرسالة الأول");
+        return;
+      }
+      openWhatsApp("رسالة للعروسين سلمى وأحمد:%0A%0A" + note);
+    });
+
+    document.getElementById("mapBtn").addEventListener("click", () => {
+      window.open(mapLink, "_blank");
+    });
+
+    const weddingDate = new Date("2027-07-07T19:00:00").getTime();
+
+    function updateCountdown(){
+      const now = Date.now();
+      const diff = Math.max(0, weddingDate - now);
+
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const minutes = Math.floor((diff / (1000 * 60)) % 60);
+      const seconds = Math.floor((diff / 1000) % 60);
+
+      document.getElementById("days").textContent = String(days).padStart(3, "0");
+      document.getElementById("hours").textContent = String(hours).padStart(2, "0");
+      document.getElementById("minutes").textContent = String(minutes).padStart(2, "0");
+      document.getElementById("seconds").textContent = String(seconds).padStart(2, "0");
+    }
+
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting){
+          entry.target.classList.add("show");
+        }
+      });
+    }, {threshold: .13});
+
+    document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
